@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./extensions/ms-python.vscode-pylance-2026.4.1/dist/typeshed-fallback/stubs/pony/pony"
+    ]
+}
